@@ -116,7 +116,7 @@ Example Results for an Optimal Planner
 If a feasible path exists, the ``OptimalPlanner`` ``search()`` method will return a shortest path and the ``plot_path()`` method will plot this path in the given environment. The two figures below are examples of executing the ``OptimalPlanner`` for the given environment (left figure) and the given environment with an additional obstacle outlined in yellow (right figure). In the left figure, the shortest path is 15 units long and it’s to move clockwise around the obstacles. If the planner chose the other direction, the path would be at least 17 units. In the right figure, the shortest path is 17 units long and it’s to move counterclockwise around the obstacles. If the planner chose the other direction, the path length would be at least 19 units long. In both these environments, the ``OptimalPlanner`` ``search()`` method has returned the shortest path. If a feasible path does not exist, the ``OptimalPlanner`` ``search()`` method will return ``None`` and the ``plot_path()`` method will not generate a plot.
 
 .. image:: images/optimal_1.png
-    :width: 5 %
+    :scale: 5
 
 .. image:: images/optimal_2.png
     :width: 5 %
