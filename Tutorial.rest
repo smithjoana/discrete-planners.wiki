@@ -66,13 +66,11 @@ Example Results for a Random Planner
 +++++++++++++++++++++++++++++++++++++++
 If the ``RandomPlanner`` ``search()`` method returns a feasible path, the ``plot_path()`` method will generate a plot of the feasible path in the environment. The two figures below are examples of a random planner returning two different feasible paths for the same environment (there are times the red dotted line becomes solid, and this is due to the robot re-visiting the same path links.) It is also possible for the ``RandomPlanner`` ``search()`` method to not find a path before the **max_step_number** is reached and return ``None``. In this case, the ``plot_path()`` method would not generate a plot. 
 
-|img1| |img2|
+image:: images/random_1.png
+    :width: 20 %
 
-.. |img1| image:: images/random_1.png
-		:width: 20 %
-
-.. |img2| image:: images/random_2.png
-		:width: 20 %
+image:: images/random_2.png
+    :width: 20 %
 
 Optimal Planner
 ~~~~~~~~~~~~~~~~~~
@@ -116,7 +114,7 @@ If a feasible path exists, the ``OptimalPlanner`` ``search()`` method will retur
 |img3| |img4|
 
 .. |img3| image:: images/optimal_1.png
-		:width: 50 %
+	:width: 50 %
 
 .. |img4| image:: images/optimal_2.png
-		:width: 50 %
+	:width: 50 %
