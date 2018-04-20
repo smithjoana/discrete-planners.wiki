@@ -69,10 +69,10 @@ If the ``RandomPlanner`` ``search()`` method returns a feasible path, the ``plot
 |img1| |img2|
 
 .. |img1| image:: images/random_1.png
-		:width: 50 %
+		:width: 20 %
 
 .. |img2| image:: images/random_2.png
-		:width: 50 %
+		:width: 20 %
 
 Optimal Planner
 ~~~~~~~~~~~~~~~~~~
