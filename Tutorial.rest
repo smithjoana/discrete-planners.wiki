@@ -118,5 +118,5 @@ If a feasible path exists, the ``OptimalPlanner`` ``search()`` method will retur
 .. image:: images/optimal_1.png
     :width: 5 %
 
-.. |img4| image:: images/optimal_2.png
-		:width: 50 %
+.. image:: images/optimal_2.png
+    :width: 5 %
